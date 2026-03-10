@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+body {
+  background-color: #292524;
+  color: #1c1917;
+  font-family: "Inter", system-ui, sans-serif;
+  user-select: none;
+  overflow: hidden;
+}
+
+.game-container {
+  image-rendering: pixelated;
+}
+
+.tile-grass {
+  background-color: #5c9e31;
+  background-image: radial-gradient(#4a8226 15%, transparent 16%), radial-gradient(#4a8226 15%, transparent 16%);
+  background-size: 16px 16px;
+  background-position: 0 0, 8px 8px;
+}
+.tile-dirt {
+  background-color: #d4a373;
+  background-image: radial-gradient(#c28e5c 15%, transparent 16%), radial-gradient(#c28e5c 15%, transparent 16%);
+  background-size: 20px 20px;
+  background-position: 0 0, 10px 10px;
+}
+.tile-wood {
+  background-color: #a0522d;
+  background-image: repeating-linear-gradient(to right, #a0522d, #a0522d 18px, #8b4513 18px, #8b4513 20px);
+}
+.tile-office {
+  background-color: #e0e0e0;
+  background-image: linear-gradient(45deg, #d0d0d0 25%, transparent 25%, transparent 75%, #d0d0d0 75%, #d0d0d0), linear-gradient(45deg, #d0d0d0 25%, transparent 25%, transparent 75%, #d0d0d0 75%, #d0d0d0);
+  background-size: 20px 20px;
+  background-position: 0 0, 10px 10px;
+}
+.tile-factory {
+  background-color: #78716c;
+  background-image: radial-gradient(#57534e 20%, transparent 20%);
+  background-size: 10px 10px;
+}
+.tile-store {
+  background-color: #fef08a;
+  background-image: linear-gradient(45deg, #fde047 25%, transparent 25%, transparent 75%, #fde047 75%, #fde047), linear-gradient(45deg, #fde047 25%, transparent 25%, transparent 75%, #fde047 75%, #fde047);
+  background-size: 20px 20px;
+  background-position: 0 0, 10px 10px;
+}
+
+.stardew-panel {
+  background-color: #fef3c7;
+  border: 4px solid #b45309;
+  border-radius: 8px;
+  box-shadow: inset 0 0 0 2px #fde68a, 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.stardew-btn {
+  background-color: #fcd34d;
+  border: 4px solid #d97706;
+  border-radius: 8px;
+  box-shadow: inset 0 -4px 0 rgba(0,0,0,0.1);
+  transition: transform 0.1s, box-shadow 0.1s;
+  font-weight: bold;
+  color: #78350f;
+}
+.stardew-btn:hover:not(:disabled) {
+  background-color: #fde68a;
+}
+.stardew-btn:active:not(:disabled) {
+  transform: translateY(4px);
+  box-shadow: inset 0 0 0 rgba(0,0,0,0.1);
+}
+.stardew-btn:disabled {
+  background-color: #d6d3d1;
+  border-color: #78716c;
+  color: #57534e;
+  box-shadow: none;
+  transform: translateY(4px);
+}
+
+/* Custom scrollbar for logs and modals */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #b45309;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #92400e;
+}
